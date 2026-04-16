@@ -1,0 +1,11 @@
+Python is a powerful programming language. Python is widely used in systems engineering, 
+data science, and backend development. In backend development, Java is also very popular, 
+but Python remains a favorite for its simplicity and readability. 
+
+Software engineering requires problem-solving skills. To be a good engineer, you need 
+to practice coding, testing, and debugging. Remember: practice makes perfect! 
+Coding is not just about writing lines of code; coding is about creating solutions.
+
+Is Python better than Java? Or is Java better than Python? The answer depends on the 
+project requirements. In this project, we are analyzing word frequency using Python. 
+Python, Python, Python!
